@@ -95,13 +95,13 @@ function repoOf(url) {
   return match ? `${match[1]}/${match[2]}` : null;
 }
 
-function apiHeaders() {
+export function apiHeaders() {
   const headers = { ...USER_AGENT, Accept: 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28' };
   if (process.env.GITHUB_TOKEN) headers.Authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
   return headers;
 }
 
-async function fetchJson(url) {
+export async function fetchJson(url) {
   const response = await fetch(url, { headers: USER_AGENT });
   if (!response.ok) throw new Error(`${url} answered ${response.status}`);
   return response.json();

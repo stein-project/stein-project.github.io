@@ -11,6 +11,8 @@
     "build": "node scripts/build.mjs",
     "build:offline": "node scripts/build.mjs --offline",
     "dev": "node scripts/build.mjs --offline --drafts && node scripts/serve.mjs",
+    "dev:docs": "node scripts/build.mjs --offline --drafts --local-docs && node scripts/serve.mjs",
+    "check:links": "node scripts/check-links.mjs",
     "serve": "node scripts/serve.mjs"
   },
   "dependencies": {

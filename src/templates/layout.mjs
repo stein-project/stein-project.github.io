@@ -15,13 +15,22 @@ const NAV = [
   { key: 'mods', path: '/mods/' },
   { key: 'news', path: '/news/' },
   { key: 'changelog', path: '/changelog/' },
+  { key: 'docs', path: '/docs/' },
 ];
-const NUMERALS = ['I', 'II', 'III', 'IV', 'V', 'VI'];
-const FOOTER_NAV = [...NAV.slice(0, 4), { key: 'downloads', path: '/downloads/' }, ...NAV.slice(4)];
+const NUMERALS = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII'];
+
+/** The menu of this build: the documentation only shows up once there is a reference to show. */
+const navFor = (ctx) => NAV.filter((item) => item.key !== 'docs' || ctx.docs);
+const footerNav = (ctx) => {
+  const nav = navFor(ctx);
+  const at = nav.findIndex((item) => item.key === 'mods') + 1;
+  return [...nav.slice(0, at), { key: 'downloads', path: '/downloads/' }, ...nav.slice(at)];
+};
 
 /** The top bar's button follows the area: the choice is still open on the home page. */
 function downloadTarget(ctx, page) {
   if (page.key === 'home') return ctx.href('/downloads/');
+  if (page.key === 'docs') return ctx.href('/loader/#mods');
   return page.key === 'loader' ? '#install' : clientDownloadUrl(ctx);
 }
 
@@ -85,7 +94,7 @@ export function layout(ctx, page, content) {
       </a>
 
       <nav class="nav" id="nav" aria-label="${t.nav.main}">
-        ${NAV.map((item, index) => html`
+        ${navFor(ctx).map((item, index) => html`
         <a class="nav__link" href="${ctx.href(item.path)}"${item.key === page.key ? html` aria-current="page"` : ''}>
           <span class="nav__n">${NUMERALS[index]}</span>${t.nav[item.key]}
         </a>`)}
@@ -123,7 +132,7 @@ export function layout(ctx, page, content) {
         <p class="footer__by">${format(t.footer.by, { author: config.author })}</p>
       </div>
       <nav class="footer__links mono" aria-label="${t.nav.footer}">
-        ${FOOTER_NAV.map((item) => html`<a href="${ctx.href(item.path)}">${t.nav[item.key]}</a>`)}
+        ${footerNav(ctx).map((item) => html`<a href="${ctx.href(item.path)}">${t.nav[item.key]}</a>`)}
         <a href="${config.discord}" rel="noopener">${t.nav.discord}</a>
         <a href="${config.github}" rel="noopener">GitHub</a>
         <a href="${ctx.href('/news/feed.xml')}">RSS</a>
