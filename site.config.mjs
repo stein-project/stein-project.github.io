@@ -58,7 +58,27 @@ export default {
     'https://github.com/Stein-Project/minimap/releases/latest/download/steinmods.json',
     'https://github.com/Stein-Project/mouse/releases/latest/download/steinmods.json',
     'https://github.com/Stein-Project/combat/releases/latest/download/steinmods.json',
+    'https://github.com/Stein-Project/chat-mod/releases/latest/download/steinmods.json',
+    'https://github.com/Stein-Project/hitboxes-mod/releases/latest/download/steinmods.json',
+    'https://github.com/Stein-Project/nametags-mod/releases/latest/download/steinmods.json',
   ],
 
   thirdPartySources: [],
+
+  /**
+   * The documentation for mod authors (/docs/). The reference is the api.json the Loader build
+   * writes (build/docs/api.json) and each Loader release attaches: the site reads it from the
+   * latest release of `repos.loader`, like the changelog, and leaves the whole section out while no
+   * release has one. The guides' code samples are read from the files they name (`sdk:<path>`,
+   * `loader:<path>`), at the tag of the latest release of that repository.
+   *
+   * For local work, `npm run dev:docs` reads everything from the checkouts in `local` instead
+   * (paths from this folder; STEIN_LOADER_DIR / STEIN_SDK_DIR override them), after
+   * `./gradlew build` in the Loader.
+   */
+  docs: {
+    asset: 'api.json',
+    repos: { loader: 'Stein-Project/loader', sdk: 'Stein-Project/sdk' },
+    local: { loader: '../stein-project/loader', sdk: '../stein-project/sdk' },
+  },
 };

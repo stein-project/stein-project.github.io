@@ -14,6 +14,8 @@ Requires Node 20 or newer.
 npm install
 npm run build        # builds dist/ from the releases and mod indexes on GitHub
 npm run dev          # offline build, with drafts, and a server at http://localhost:4000
+npm run dev:docs     # the same, with the documentation from local Loader and SDK checkouts
+npm run check:links  # after a build: every internal link and #anchor of dist/ leads somewhere
 ```
 
 `npm run build` caches what it reads in `.cache/`; after that, `npm run build:offline` works without a
@@ -24,6 +26,7 @@ an hour.
 
 ```
 content/news/<YYYY-MM-DD>-<slug>/   a post: index.en.md, index.es.md, index.pt.md and its images
+content/docs/<NN>-<slug>/           a documentation guide, same files (00-overview opens /docs/)
 design/og.html                      source of the share image (static/assets/img/og.png)
 scripts/build.mjs                   builds dist/
 scripts/serve.mjs                   local server for dist/
@@ -85,6 +88,30 @@ Markdown text. Images relative to the folder: ![description](chart.png)
 `title` is required. `date` is optional (default: the date in the folder name). With `draft: true`, the
 post only shows in `npm run dev`. The Markdown also takes the Discord marks `-# footnote` and `<#channel>`
 (a link to the server), so texts from there can be reused.
+
+### Documentation
+
+`/docs/` is for mod authors: short guides in `content/docs/` (in every locale) and the reference of the Stein Loader
+API, rendered from the `api.json` the Loader build writes (`./gradlew build` → `build/docs/api.json`): one page per
+package with an anchor per type and member, the events catalog with each contract, `steinmod.json` and the
+rewritten-targets table. The reference is the code's own Javadoc, in English; the words around it are translated.
+
+- `npm run build` reads `api.json` from the latest release of the Loader (`docs` in `site.config.mjs`) and caches it in
+  `.cache/docs.json`. While no release has one, the section and its menu entry are left out.
+- `npm run dev:docs` reads it from the local checkouts instead (`docs.local`, or `STEIN_LOADER_DIR` / `STEIN_SDK_DIR`).
+
+Code samples in the guides are never pasted: a fenced block with an empty body names the file and the lines, and the
+build fills it in (from the checkout, or from the repository at the tag of its latest release). A sample whose text is
+no longer in the file fails the build.
+
+````md
+```java file=sdk:template/src/main/java/com/example/examplemod/mixin/GuiIngameMixin.java from="@Mixin(GuiIngame.class)"
+```
+````
+
+`from` starts at the first line containing the text and runs to the end of the statement or block it opens; `to` ends
+at a line instead; no `from` takes the whole file. Links to the reference are `api:<Type>`, `api:<Type>:<member>(Params)`,
+`api:<package>`, `api:catalog`, `api:steinmod` and `api:targets`; one that leads nowhere fails the build too.
 
 ### Interface texts
 
