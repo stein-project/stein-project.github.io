@@ -58,6 +58,9 @@ export default {
     'https://github.com/Stein-Project/minimap/releases/latest/download/steinmods.json',
     'https://github.com/Stein-Project/mouse/releases/latest/download/steinmods.json',
     'https://github.com/Stein-Project/combat/releases/latest/download/steinmods.json',
+    'https://github.com/Stein-Project/chat-mod/releases/latest/download/steinmods.json',
+    'https://github.com/Stein-Project/hitboxes-mod/releases/latest/download/steinmods.json',
+    'https://github.com/Stein-Project/nametags-mod/releases/latest/download/steinmods.json',
   ],
 
   thirdPartySources: [],
