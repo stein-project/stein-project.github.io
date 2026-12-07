@@ -248,10 +248,10 @@ export default {
 
   mods: {
     title: 'Mods',
-    description: 'Os mods do Stein Loader: os oficiais, todos listados no Stein Client, e os de outros autores.',
+    description: 'Os mods do Stein Loader: os oficiais, todos listados no Stein Client, as adições e os de outros autores.',
     label: 'Mods',
     heading: 'Mods que *se atualizam sozinhos*.',
-    lead: 'Todo mod daqui roda no Stein Loader. Os oficiais estão todos no Stein Client, desligados: você ativa os que quiser.',
+    lead: 'Todo mod daqui roda no Stein Loader. Os oficiais estão todos no Stein Client, desligados: você ativa os que quiser. As adições você adiciona.',
     howTitle: 'No Stein Client, *com um clique*.',
     howStepsHtml: [
       ['Abra a aba Mods', 'Os mods oficiais estão listados lá. Ative os que quiser.'],
@@ -263,10 +263,10 @@ export default {
     thirdParty: 'Terceiros',
     officialLabel: 'Oficiais',
     officialTitle: 'Feitos e mantidos *pelo Stein Project*.',
-    officialLead: 'Código aberto sob a Mozilla Public License 2.0, todos listados no Stein Client e desligados até você ativar. Mudam só o que você vê e as ferramentas que você tem. Alguns servidores não permitem alguns deles: confira as regras de onde você joga.',
-    extraLabel: 'Extras',
-    extraTitle: 'Oficiais, *para servidores específicos*.',
-    extraLeadHtml: 'Também são do Stein Project, mas não vêm sozinhos no Stein Client: cada um serve a alguns servidores. Para usar, copie o <strong>link da fonte</strong> e cole em <strong>Mods → Adicionar fonte</strong>; ele se atualiza como os outros. Alguns servidores não permitem alguns deles: confira as regras de onde você joga.',
+    officialLead: 'Código aberto sob a Mozilla Public License 2.0, todos listados no Stein Client e desligados até você ativar. Mudam só o que você vê e as ferramentas que você tem.',
+    extraLabel: 'Adições',
+    extraTitle: 'Do Stein Project, *para servidores específicos*.',
+    extraLeadHtml: 'Também são do Stein Project, mas não vêm sozinhos no Stein Client: cada um serve a alguns servidores. Para usar, copie o <strong>link da fonte</strong> e cole em <strong>Mods → Adicionar fonte</strong>; ele se atualiza como os outros.',
     thirdLabel: 'De terceiros',
     thirdTitle: 'De *outros autores*.',
     thirdLeadHtml: 'Não são mantidos pelo Stein Project. Para instalar um no Stein Client, copie o <strong>link da fonte</strong> e cole em <strong>Mods → Adicionar fonte</strong>. Adicione só fontes de autores em quem você confia: um mod roda dentro do seu jogo.',

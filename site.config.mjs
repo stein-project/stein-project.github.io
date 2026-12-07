@@ -11,7 +11,8 @@
  * Mods come in three groups. The official mods are the `sources` of the Stein Loader index (the
  * first address of `modIndex` that answers), the same list the Stein Client and the installer read:
  * every official mod is there, listed in the Stein Client and off until the player turns it on.
- * `extraSources` (empty now) would list official mods the player adds by their link. The
+ * The extras (`extraSources`, the additions) are Stein Project's too, but the Stein Client does not
+ * list them: the player adds them by their link. A mod in `extraSources` wins over the base list. The
  * third-party ones are the indexes in `thirdPartySources`. Each source is a steinmods.json published with the mod's releases; an extra
  * with no release yet simply doesn't show up, and a mod in `extraSources` wins over the base list.
  */
@@ -53,7 +54,10 @@ export default {
     'https://raw.githubusercontent.com/Stein-Project/stein-loader/main/stein.json',
   ],
 
-  extraSources: [],
+  extraSources: [
+    'https://github.com/Stein-Project/mouse/releases/latest/download/steinmods.json',
+    'https://github.com/Stein-Project/combat/releases/latest/download/steinmods.json',
+  ],
 
   thirdPartySources: [],
 

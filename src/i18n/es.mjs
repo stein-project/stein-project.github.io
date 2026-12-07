@@ -248,10 +248,10 @@ export default {
 
   mods: {
     title: 'Mods',
-    description: 'Los mods de Stein Loader: los oficiales, todos listados en Stein Client, y los de otros autores.',
+    description: 'Los mods de Stein Loader: los oficiales, todos listados en Stein Client, las adiciones y los de otros autores.',
     label: 'Mods',
     heading: 'Mods que *se actualizan solos*.',
-    lead: 'Todos los mods de aquí funcionan en Stein Loader. Los oficiales están todos en Stein Client, desactivados: activas los que quieras.',
+    lead: 'Todos los mods de aquí funcionan en Stein Loader. Los oficiales están todos en Stein Client, desactivados: activas los que quieras. Las adiciones las añades tú.',
     howTitle: 'En Stein Client, *con un clic*.',
     howStepsHtml: [
       ['Abre la pestaña Mods', 'Los mods oficiales aparecen ahí. Activa los que quieras.'],
@@ -263,10 +263,10 @@ export default {
     thirdParty: 'Terceros',
     officialLabel: 'Oficiais',
     officialTitle: 'Hechos y mantenidos *por Stein Project*.',
-    officialLead: 'Código abierto bajo la Mozilla Public License 2.0, todos listados en Stein Client y desactivados hasta que los actives. Cambian solo lo que ves y las herramientas que tienes. Algunos servidores no permiten algunos de ellos: consulta las reglas de donde juegas.',
-    extraLabel: 'Extras',
-    extraTitle: 'Oficiales, *para servidores específicos*.',
-    extraLeadHtml: 'También son de Stein Project, pero no vienen solos en Stein Client: cada uno sirve a algunos servidores. Para usarlo, copia su <strong>enlace de la fuente</strong> y pégalo en <strong>Mods → Añadir fuente</strong>; se actualiza como los demás. Algunos servidores no permiten algunos de ellos: consulta las reglas de donde juegas.',
+    officialLead: 'Código abierto bajo la Mozilla Public License 2.0, todos listados en Stein Client y desactivados hasta que los actives. Cambian solo lo que ves y las herramientas que tienes.',
+    extraLabel: 'Adiciones',
+    extraTitle: 'De Stein Project, *para servidores específicos*.',
+    extraLeadHtml: 'También son de Stein Project, pero no vienen solos en Stein Client: cada uno sirve a algunos servidores. Para usarlo, copia su <strong>enlace de la fuente</strong> y pégalo en <strong>Mods → Añadir fuente</strong>; se actualiza como los demás.',
     thirdLabel: 'De terceros',
     thirdTitle: 'De *otros autores*.',
     thirdLeadHtml: 'No los mantiene Stein Project. Para instalar uno en Stein Client, copia su <strong>enlace de la fuente</strong> y pégalo en <strong>Mods → Añadir fuente</strong>. Añade solo fuentes de autores en los que confíes: un mod se ejecuta dentro de tu juego.',
