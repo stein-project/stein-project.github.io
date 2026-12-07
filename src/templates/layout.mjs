@@ -136,6 +136,7 @@ export function layout(ctx, page, content) {
         <a href="${config.discord}" rel="noopener">${t.nav.discord}</a>
         <a href="${config.github}" rel="noopener">GitHub</a>
         <a href="${ctx.href('/news/feed.xml')}">RSS</a>
+        <a href="${ctx.href('/code-signing/')}">${t.footer.signing}</a>
       </nav>
       <p class="footer__legal">${t.footer.alpha}<br>${t.footer.legal}</p>
       <p class="footer__copy mono">© ${ctx.buildDate.getFullYear()} ${config.name}</p>

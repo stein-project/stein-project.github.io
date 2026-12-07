@@ -282,3 +282,18 @@ ${urls}
 </urlset>
 `;
 }
+
+/* ── Code signing policy ────────────────────────────────────────────────── */
+
+/** The code signing policy SignPath Foundation asks for, with the Stein Client's privacy. */
+export function signingPage(ctx) {
+  const s = ctx.t.signing;
+  return html`
+    ${pageHead('', s.label, s.heading, s.lead)}
+
+    <section class="section section--tight">
+      <div class="wrap wrap--narrow">
+        <div class="prose">${raw(renderMarkdown(s.body, { headingShift: 1 }))}</div>
+      </div>
+    </section>`;
+}

@@ -26,7 +26,17 @@ export default {
     homeLabel: 'Stein Project, inicio',
   },
 
+  signing: {
+    title: "Code signing policy",
+    description: "La política de firma de código (code signing policy) de Stein Client y lo que envía por la red.",
+    label: "Firma de código",
+    heading: "*Code signing* policy.",
+    lead: "Cómo se firma Stein Client y qué envía por la red.",
+    body: "Free code signing provided by [SignPath.io](https://about.signpath.io), certificate by [SignPath Foundation](https://signpath.org).\n\nLa firma de código es gratuita, hecha por SignPath.io con el certificado de SignPath Foundation, que aparece como editor en Windows.\n\n## Qué se firma\n\nSolo `SteinClient.exe`, generado por GitHub Actions a partir del código público de [Stein Client](https://github.com/stein-project/client) (licencia MPL 2.0). Cada solicitud de firma se aprueba a mano. Nada generado en otro lugar, ni ningún archivo de terceros, se firma con este certificado.\n\n## Equipo\n\n- **Commits y revisión:** [X4vieer](https://github.com/brenoxavier)\n- **Aprobación:** [X4vieer](https://github.com/brenoxavier)\n\n## Privacidad\n\nStein Client no envía nada sobre ti a nadie: sin analytics, sin telemetría, sin anuncios. Solo habla con los servicios que necesita para funcionar:\n\n- **Microsoft, Xbox Live y Minecraft** (`login.live.com`, `xboxlive.com`, `minecraftservices.com`): iniciar sesión y confirmar que la cuenta tiene el juego. El token queda en el almacén de credenciales de Windows.\n- **Mojang** (`mojang.com`, `minecraft.net`): el propio Minecraft 1.8.9 y la skin de cada cuenta, para la cabeza que se muestra a su lado (el mismo perfil público que lee cualquier servidor).\n- **GitHub** (`github.com`, `githubusercontent.com`, `stein-project.github.io`): Stein Loader, Java, los mods oficiales, las actualizaciones del launcher y el registro de Stein, leído sin ninguna información tuya.\n- **Fuentes de mods de terceros que añadas**: donde su autor las aloja, solo después de que confirmes el aviso.\n\n## Desinstalar\n\nBorra `SteinClient.exe` y la carpeta `%APPDATA%\\.steinclient` (mundos, ajustes y mods están ahí; guarda la carpeta `saves` antes, si quieres). Las cuentas Microsoft guardadas están en `%APPDATA%\\.steinauth` y en el Administrador de credenciales de Windows (entradas que terminan en `.SteinAuth`).",
+  },
+
   footer: {
+    signing: "Code signing policy",
     by: 'By {author}',
     alpha: 'En fase de pruebas (alpha): pueden ocurrir errores y cierres inesperados. Úsalo bajo tu propio riesgo.',
     legal: 'No afiliado a Mojang Studios ni a Microsoft. Minecraft es una marca registrada de Microsoft Corporation.',
