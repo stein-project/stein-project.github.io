@@ -251,10 +251,10 @@ export default {
 
   mods: {
     title: 'Mods',
-    description: 'The mods for Stein Loader: the base ones that come with Stein Client, and the official extras for specific servers.',
+    description: 'The mods for Stein Loader: the official ones, all listed in Stein Client, and those by other authors.',
     label: 'Mods',
     heading: 'Mods that *update themselves*.',
-    lead: 'Every mod here runs on Stein Loader. The base ones come with Stein Client; the extras you add yourself.',
+    lead: 'Every mod here runs on Stein Loader. The official ones are all in Stein Client, turned off: you turn on the ones you want.',
     howTitle: 'In Stein Client, *one click*.',
     howStepsHtml: [
       ['Open the Mods tab', 'The official mods are listed there. Turn on the ones you want.'],
@@ -264,9 +264,9 @@ export default {
     official: 'Official',
     extra: 'Extra',
     thirdParty: 'Third party',
-    officialLabel: 'Base',
+    officialLabel: 'Official',
     officialTitle: 'Made and maintained *by Stein Project*.',
-    officialLead: 'Open source under the Mozilla Public License 2.0, listed in Stein Client from the start. They change only what you see and the tools you have, and work on any server.',
+    officialLead: 'Open source under the Mozilla Public License 2.0, all listed in Stein Client and off until you turn them on. They change only what you see and the tools you have. Some servers don’t allow some of them: check the rules of where you play.',
     extraLabel: 'Extras',
     extraTitle: 'Official, *for specific servers*.',
     extraLeadHtml: 'Also made by Stein Project, but they don’t come with Stein Client on their own: each one serves some servers. To use one, copy its <strong>source link</strong> and paste it in <strong>Mods → Add source</strong>; it updates like the others. Some servers don’t allow some of these: check the rules of where you play.',

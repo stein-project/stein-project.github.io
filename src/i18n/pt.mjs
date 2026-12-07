@@ -248,10 +248,10 @@ export default {
 
   mods: {
     title: 'Mods',
-    description: 'Os mods do Stein Loader: os da base, que vêm com o Stein Client, e os extras oficiais para servidores específicos.',
+    description: 'Os mods do Stein Loader: os oficiais, todos listados no Stein Client, e os de outros autores.',
     label: 'Mods',
     heading: 'Mods que *se atualizam sozinhos*.',
-    lead: 'Todo mod daqui roda no Stein Loader. Os da base vêm com o Stein Client; os extras você adiciona.',
+    lead: 'Todo mod daqui roda no Stein Loader. Os oficiais estão todos no Stein Client, desligados: você ativa os que quiser.',
     howTitle: 'No Stein Client, *com um clique*.',
     howStepsHtml: [
       ['Abra a aba Mods', 'Os mods oficiais estão listados lá. Ative os que quiser.'],
@@ -261,9 +261,9 @@ export default {
     official: 'Oficial',
     extra: 'Extra',
     thirdParty: 'Terceiros',
-    officialLabel: 'Base',
+    officialLabel: 'Oficiais',
     officialTitle: 'Feitos e mantidos *pelo Stein Project*.',
-    officialLead: 'Código aberto sob a Mozilla Public License 2.0, listados no Stein Client desde o início. Mudam só o que você vê e as ferramentas que você tem, e funcionam em qualquer servidor.',
+    officialLead: 'Código aberto sob a Mozilla Public License 2.0, todos listados no Stein Client e desligados até você ativar. Mudam só o que você vê e as ferramentas que você tem. Alguns servidores não permitem alguns deles: confira as regras de onde você joga.',
     extraLabel: 'Extras',
     extraTitle: 'Oficiais, *para servidores específicos*.',
     extraLeadHtml: 'Também são do Stein Project, mas não vêm sozinhos no Stein Client: cada um serve a alguns servidores. Para usar, copie o <strong>link da fonte</strong> e cole em <strong>Mods → Adicionar fonte</strong>; ele se atualiza como os outros. Alguns servidores não permitem alguns deles: confira as regras de onde você joga.',
