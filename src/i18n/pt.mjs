@@ -170,7 +170,7 @@ export default {
       label: 'Como começar',
       title: 'Três passos *até o jogo*.',
       stepsHtml: [
-        ['Baixe o Stein Client', 'O arquivo <code>SteinClient.exe</code>, para Windows. Guarde onde preferir e execute.'],
+        ['Baixe o Stein Client', 'O <code>SteinClient.exe</code> para Windows, ou o <code>SteinClient.AppImage</code> para Linux. Guarde onde preferir e execute.'],
         ['Entre com a conta Microsoft', 'A conta que possui o Minecraft: Java Edition.'],
         ['Escolha os mods e jogue', 'O launcher baixa o resto e mantém tudo atualizado.'],
       ],
@@ -237,7 +237,7 @@ export default {
     stepsHtml: [
       ['Execute o SteinClient.exe', 'Guarde onde preferir. Ele se atualiza sozinho sempre que abre.'],
       ['Entre com a conta Microsoft', 'A que possui o Minecraft: Java Edition. O jogo vem da Mojang, direto para o seu computador.'],
-      ['Escolha os mods e clique em Jogar', 'Tudo fica em <code>%APPDATA%\\.steinclient</code>.'],
+      ['Escolha os mods e clique em Jogar', 'Tudo fica em <code>%APPDATA%\\.steinclient</code> (no Linux, em <code>~/.steinclient</code>; antes, marque o AppImage como executável).'],
     ],
     smartScreenHtml: '<strong>O Windows avisou sobre o arquivo?</strong> O Stein Client ainda não tem assinatura digital, então o SmartScreen pode mostrar “O Windows protegeu o computador”. Clique em <strong>Mais informações</strong> e depois em <strong>Executar assim mesmo</strong>. O SHA-256 acima é o mesmo da release no GitHub.',
     manualLabel: 'Instalação manual',

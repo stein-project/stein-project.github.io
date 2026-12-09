@@ -29,7 +29,7 @@ export default {
       label: 'Stein Client',
       releases: ['Stein-Project/client', 'Stein-Project/stein-client'],
       changelog: 'Stein-Project/client',
-      files: ['SteinClient.exe'],
+      files: ['SteinClient.exe', 'SteinClient.AppImage'],
     },
     {
       id: 'loader',
