@@ -173,7 +173,7 @@ export default {
       label: 'Getting started',
       title: 'Three steps *to the game*.',
       stepsHtml: [
-        ['Download Stein Client', 'The <code>SteinClient.exe</code> file, for Windows. Keep it anywhere and run it.'],
+        ['Download Stein Client', '<code>SteinClient.exe</code> for Windows, or <code>SteinClient.AppImage</code> for Linux. Keep it anywhere and run it.'],
         ['Sign in with Microsoft', 'The account that owns Minecraft: Java Edition.'],
         ['Pick your mods and play', 'The launcher downloads the rest and keeps everything up to date.'],
       ],
@@ -240,7 +240,7 @@ export default {
     stepsHtml: [
       ['Run SteinClient.exe', 'Keep it anywhere. It updates itself every time it opens.'],
       ['Sign in with Microsoft', 'The account that owns Minecraft: Java Edition. The game comes from Mojang, straight to your computer.'],
-      ['Pick your mods and click Play', 'Everything lives in <code>%APPDATA%\\.steinclient</code>.'],
+      ['Pick your mods and click Play', 'Everything lives in <code>%APPDATA%\\.steinclient</code> (on Linux, <code>~/.steinclient</code>; make the AppImage executable first).'],
     ],
     smartScreenHtml: '<strong>Windows warned about the file?</strong> Stein Client isn’t code-signed yet, so Windows SmartScreen may show “Windows protected your PC”. Click <strong>More info</strong> and then <strong>Run anyway</strong>. The SHA-256 above is the same as the one in the release on GitHub.',
     manualLabel: 'Manual install',
