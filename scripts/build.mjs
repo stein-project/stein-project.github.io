@@ -32,7 +32,7 @@ import { loaderPage } from '../src/templates/loader.mjs';
 import { modsPage } from '../src/templates/mods.mjs';
 import { loadDocs, loadGuides, fillSnippets, snippetFiles } from '../src/lib/docs.mjs';
 import { docsHome, eventsPage, guidePage, indexApi, packagePage, packageSlug, steinmodPage, targetsPage } from '../src/templates/docs.mjs';
-import { changelogPage, downloadsPage, feed, modChangelogPage, newsPage, notFoundPage, postPage, sitemap } from '../src/templates/pages.mjs';
+import { changelogPage, downloadsPage, signingPage, feed, modChangelogPage, newsPage, notFoundPage, postPage, sitemap } from '../src/templates/pages.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DIST = path.join(ROOT, 'dist');
@@ -111,6 +111,7 @@ async function main() {
       { key: 'client', path: '/client/', title: t.clientPage.pageTitle, description: t.clientPage.description, content: clientPage(ctx), date: buildDate },
       { key: 'loader', path: '/loader/', title: t.loaderPage.pageTitle, description: t.loaderPage.description, content: loaderPage(ctx), date: buildDate },
       { key: 'downloads', path: '/downloads/', title: t.downloads.title, description: t.downloads.description, content: downloadsPage(ctx), date: buildDate },
+      { key: 'signing', path: '/code-signing/', title: t.signing.title, description: t.signing.description, content: signingPage(ctx), date: buildDate },
       { key: 'mods', path: '/mods/', title: t.mods.title, description: t.mods.description, content: modsPage(ctx), date: buildDate },
       { key: 'news', path: '/news/', title: t.news.title, description: t.news.description, content: newsPage(ctx), date: ctx.posts[0]?.date },
       { key: 'changelog', path: '/changelog/', title: t.changelog.title, description: t.changelog.description, content: changelogPage(ctx), date: ctx.changelog[0]?.date },

@@ -29,7 +29,17 @@ export default {
     homeLabel: 'Stein Project, home',
   },
 
+  signing: {
+    title: "Code signing policy",
+    description: "The Stein Client's code signing policy and what it sends over the network.",
+    label: "Code signing",
+    heading: "*Code signing* policy.",
+    lead: "How the Stein Client is signed and what it sends over the network.",
+    body: "Free code signing provided by [SignPath.io](https://about.signpath.io), certificate by [SignPath Foundation](https://signpath.org).\n\n## What is signed\n\nOnly `SteinClient.exe`, built by GitHub Actions from the public source of the [Stein Client](https://github.com/stein-project/client) (MPL 2.0). Every signing request is approved by hand. Nothing built elsewhere, and no third-party file, is signed with this certificate.\n\n## Team\n\n- **Committers and reviewers:** [X4vieer](https://github.com/brenoxavier)\n- **Approvers:** [X4vieer](https://github.com/brenoxavier)\n\n## Privacy\n\nThe Stein Client sends nothing about you to anyone: no analytics, no telemetry, no ads. It talks only to the services it needs to work:\n\n- **Microsoft, Xbox Live and Minecraft** (`login.live.com`, `xboxlive.com`, `minecraftservices.com`): signing in and confirming that the account owns the game. The token stays in Windows' credential vault.\n- **Mojang** (`mojang.com`, `minecraft.net`): Minecraft 1.8.9 itself and each account's skin, for the head shown next to it (the same public profile any server reads).\n- **GitHub** (`github.com`, `githubusercontent.com`, `stein-project.github.io`): the Stein Loader, Java, the official mods, the launcher's updates and the Stein registry, read with no information about you.\n- **Third-party mod sources you add**: wherever their author hosts them, only after you confirm the warning.\n\n## Uninstalling\n\nDelete `SteinClient.exe` and the folder `%APPDATA%\\.steinclient` (worlds, settings and mods live there; keep a copy of your `saves` first if you want them). Saved Microsoft accounts are in `%APPDATA%\\.steinauth` and in Windows' Credential Manager (entries ending in `.SteinAuth`).",
+  },
+
   footer: {
+    signing: "Code signing policy",
     by: 'By {author}',
     alpha: 'In testing (alpha): bugs and crashes may happen. Use at your own risk.',
     legal: 'Not affiliated with Mojang Studios or Microsoft. Minecraft is a trademark of Microsoft Corporation.',
